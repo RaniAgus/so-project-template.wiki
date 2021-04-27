@@ -1,8 +1,14 @@
 # Cómo importar los proyectos desde Eclipse
 
+Para las capturas, se utilizará el ejemplo en [utnso-project-example](https://github.com/RaniAgus/utnso-project-example).
+
 ## Paso 1
 
-Importar cada proyecto por separado como "Makefile Project with existing code". Sería igual que [como se importa el TP0](https://www.youtube.com/watch?v=PgrORWmUxkI). 
+Importar cada proyecto por separado como "Makefile Project with existing code". Sería igual que [como se importa el TP0](https://www.youtube.com/watch?v=PgrORWmUxkI). En el ejemplo serían `client`, `server` y `utils`:
+
+![image](https://user-images.githubusercontent.com/39303639/116172851-dd903500-a6e1-11eb-959f-d18b8a98e61a.png)
+
+Esto permitirá que se pueda compilar y ejecutar cada proyecto fácilmente desde la carpeta correspondiente haciendo `Click derecho > Run As > Local C/C++ Application` la primera vez.
 
 ## Paso 2
 
