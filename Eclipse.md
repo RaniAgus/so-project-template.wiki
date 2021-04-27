@@ -1,4 +1,4 @@
-# Cómo importar en Eclipse
+# Cómo importar los proyectos desde Eclipse
 
 ## Paso 1
 
