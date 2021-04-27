@@ -26,4 +26,4 @@ Esto hará que Eclipse reconozca a la biblioteca como dependencia, lo que permit
 # FAQ
 
 - ¿Eso es Eclipse? Sí
-- [¿Por qué el mío no se ve así?](https://plantillasdememes.com/img/plantillas/por-que-el-mio-no-se-ve-asi1.jpg) Porque tengo instalado un paquete de plugins, [Darkest Dark Theme](https://marketplace.eclipse.org/content/darkest-dark-theme-devstyle), solo te lo recomiendo si sos un fundamentalista del tema oscuro y tu VM se banca que el Eclipse esté un poquito más cargado de cosas.
+- [¿Por qué el mío no se ve así?](https://plantillasdememes.com/img/plantillas/por-que-el-mio-no-se-ve-asi1.jpg) Porque tengo instalado un paquete de plugins, [Darkest Dark Theme](https://marketplace.eclipse.org/content/darkest-dark-theme-devstyle). Tranqui, lo único que cambia es visualmente, solo te lo recomiendo si sos un fundamentalista del tema oscuro y tu VM se banca que el Eclipse esté un poquito más cargado de cosas.
