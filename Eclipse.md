@@ -8,7 +8,7 @@ Importar cada proyecto por separado como "Makefile Project with existing code" (
 
 ![image](https://user-images.githubusercontent.com/39303639/116172851-dd903500-a6e1-11eb-959f-d18b8a98e61a.png)
 
-Esto permitirá que se pueda compilar y ejecutar cada proyecto fácilmente desde la carpeta correspondiente haciendo `Click derecho > Run As > Local C/C++ Application` la primera vez, y el botoncito de `Run` el resto de las veces.
+Esto permitirá que se pueda compilar y ejecutar ambos módulos fácilmente desde la carpeta correspondiente haciendo `Click derecho > Run As > Local C/C++ Application` la primera vez, y el botoncito de `Run` el resto de las veces.
 
 ## Paso 2
 
