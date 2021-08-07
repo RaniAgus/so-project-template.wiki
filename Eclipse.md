@@ -1,6 +1,6 @@
 # Cómo importar los proyectos desde Eclipse
 
-Para las capturas, utilicé el ejemplo en [utnso-project-example](https://github.com/RaniAgus/utnso-project-example).
+Para las capturas, utilicé un ejemplo con 3 proyectos: dos módulos "client" y "server" + una biblioteca estática "utils".
 
 ## Paso 1
 
