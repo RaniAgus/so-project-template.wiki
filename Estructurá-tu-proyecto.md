@@ -21,11 +21,11 @@ deja el binario en `bin/`:
 .
 └─── {ProjectName}/
       └─── bin/
-      |     └─── {ProjectName}  # Archivo binario final 
+      |     └─── {ProjectName}.out   # Archivo binario final 
       └─── obj/
-      |     └─── *.o / *.d      # Archivos generados al compilar
+      |     └─── *.o / *.d           # Archivos generados al compilar
       └─── src/
-      |     └─── *.c / *.h      # Código y headers
+      |     └─── *.c / *.h           # Código y headers
       └─── makefile
 ```
 
@@ -48,14 +48,14 @@ un archivo `main.c` en la carpeta raíz y también deja el binario ahí mismo:
 .
 └─── {ProjectName}/
       └─── include/
-      |     └─── *.h             # Headers
+      |     └─── *.h                 # Headers
       └─── obj/
-      |     └─── *.o / *.d       # Archivos generados al compilar
+      |     └─── *.o / *.d           # Archivos generados al compilar
       └─── src/
-      |     └─── *.c             # Código
+      |     └─── *.c                 # Código
       └─── makefile
-      └─── main.c                # Código del main.c
-      └─── {ProjectName}         # Archivo binario final 
+      └─── main.c                    # Código del main.c
+      └─── {ProjectName}.out         # Archivo binario final 
 ```
 
 Para esto, debemos editar lo siguiente:
