@@ -2,7 +2,7 @@
 
 Para las capturas, utilicé un ejemplo con 3 proyectos: dos módulos "client" y "server" + una biblioteca estática "utils".
 
-## Paso 1
+## Paso 1 - Agregar al workspace
 
 Importar cada proyecto por separado como "Makefile Project with existing code" (ver [video](https://www.youtube.com/watch?v=PgrORWmUxkI)):
 
@@ -10,7 +10,7 @@ Importar cada proyecto por separado como "Makefile Project with existing code" (
 
 Esto permitirá que se pueda compilar y ejecutar ambos módulos fácilmente desde la carpeta correspondiente haciendo `Click derecho > Run As > Local C/C++ Application` la primera vez, y el botoncito de `Run` el resto de las veces.
 
-## Paso 2
+## Paso 2 - Vincular la static library
 
 En cada módulo (en el ejemplo serían `client` y `server`) hay que hacer `Click derecho > Properties` y luego:
 
@@ -23,7 +23,7 @@ En cada módulo (en el ejemplo serían `client` y `server`) hay que hacer `Click
 
 Esto hará que Eclipse reconozca a la biblioteca como dependencia, lo que permitirá que funcione el autocompletado y que se verifique si hubo algún cambio en la biblioteca antes de compilar el proyecto.
 
-# FAQ
+## FAQ
 
 - ¿Eso es Eclipse? Sí
 - [¿Por qué el mío no se ve así?](https://plantillasdememes.com/img/plantillas/por-que-el-mio-no-se-ve-asi1.jpg) Porque tengo instalado un paquete de plugins, [Darkest Dark Theme](https://marketplace.eclipse.org/content/darkest-dark-theme-devstyle). Tranqui, lo único que cambia es visualmente, solo te lo recomiendo si sos un fundamentalista del tema oscuro y tu VM se banca que el Eclipse esté un poquito más cargado de cosas.
