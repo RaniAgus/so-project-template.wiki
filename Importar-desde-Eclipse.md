@@ -1,6 +1,4 @@
-# Cómo importar los proyectos desde Eclipse
-
-Para las capturas, utilicé un ejemplo con 3 proyectos: dos módulos "client" y "server" + una biblioteca estática "utils".
+Nota: Para las capturas, utilicé un ejemplo con 3 proyectos: dos módulos "client" y "server" + una biblioteca estática "utils".
 
 ## Paso 1 - Agregar al workspace
 
