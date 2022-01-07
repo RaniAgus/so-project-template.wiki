@@ -360,20 +360,6 @@ con la biblioteca `readline` crasheen si usan este framework por un bug. Una
 posible solución sencilla a esto es incluir todas las funciones que usen 
 `readline` dentro del `main()`.
 
-Debido a este bug, el makefile incluye una línea para forzar excluir `readline`
-del proyecto. 
-
-```makefile
-# Testing libraries
-TEST_LIBS=$(TEST_LIB) $(filter-out readline,$(LIBS))
-```
-
-Si estás usando CUnit, deberás cambiarlo por:
-```makefile
-# Testing libraries
-TEST_LIBS=$(TEST_LIB) $(LIBS)
-```
-
 ### 8. ¿Cómo despliego el proyecto?
 
 Utilizando las reglas `make release` y `make install`, podemos desplegar el 
