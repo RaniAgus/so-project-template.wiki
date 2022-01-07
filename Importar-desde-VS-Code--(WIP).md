@@ -2,7 +2,7 @@ Para las capturas, utilicé un ejemplo con 3 proyectos: dos módulos "client" y 
 
 ![tree](https://user-images.githubusercontent.com/39303639/131669842-6cbaab04-d6be-438a-9f5a-2a8c9920ead4.png)
 
-## Paso 0 - Instalar los plugins necesarios (recomendado)
+## Paso 0 - Instalar algunos plugins (recomendado)
 
 ## Paso 1 - Agregar al workspace
 
