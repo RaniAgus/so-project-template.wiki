@@ -353,12 +353,17 @@ TEST_NAME=$(shell cd . && pwd | xargs basename)
 PROJ_PATH=../project
 ```
 
-- ¡Eso es todo!
+- ¡Eso es todo! Bueno, casi todo...
 
-**Advertencia**: Es probable que los proyectos que cuenten 
-con la biblioteca `readline` crasheen si usan este framework por un bug. Una 
-posible solución sencilla a esto es incluir todas las funciones que usen 
-`readline` dentro del `main()`.
+⚠️ ADVERTENCIA SI VAS A USAR CSPEC ⚠️: Es probable que los proyectos que 
+cuenten con la biblioteca `readline` crasheen si usan este framework por 
+un [bug](https://github.com/mumuki/cspec/issues/22). Una posible solución 
+sencilla a esto es incluir todas las funciones que usen `readline` dentro 
+del archivo fuente donde se encuentra `main()`, junto con el `#include`:
+
+```c
+#include <readline/readline.h>
+```
 
 ### 8. ¿Cómo despliego el proyecto?
 
