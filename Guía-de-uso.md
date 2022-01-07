@@ -122,7 +122,7 @@ revisar la
 
 ### 4. ¿Cómo lo importo en el IDE?
 
-- [Cómo importar en Eclipse](https://github.com/RaniAgus/so-project-template/wiki/Eclipse)
+- [Cómo importar en Eclipse](https://github.com/RaniAgus/so-project-template/wiki/Importar-desde-Eclipse)
 - Cómo importar en Visual Studio Code (WIP)
 
 ### 5. ¿Qué comandos uso para compilar?
