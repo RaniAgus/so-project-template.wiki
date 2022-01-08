@@ -4,20 +4,20 @@
 las [releases](https://github.com/RaniAgus/so-project-template/releases):
 
 ```
-bash <(wget -qO- https://github.com/RaniAgus/so-project-template/releases/latest/download/init.sh) project
+bash <(wget -qO- https://github.com/RaniAgus/so-project-template/releases/download/v3.0.0/init.sh) project
 ```
 
 - Para crear una static library se deberá hacer el mismo procedimiento, en este
 caso mediante la carpeta `static/`:
 
 ```
-bash <(wget -qO- https://github.com/RaniAgus/so-project-template/releases/latest/download/init.sh) static
+bash <(wget -qO- https://github.com/RaniAgus/so-project-template/releases/download/v3.0.0/init.sh) static
 ```
 
 - Para crear una shared library se deberá hacer el mismo procedimiento, en este
 caso mediante la carpeta `shared/`:
 ```
-bash <(wget -qO- https://github.com/RaniAgus/so-project-template/releases/latest/download/init.sh) shared
+bash <(wget -qO- https://github.com/RaniAgus/so-project-template/releases/download/v3.0.0/init.sh) shared
 ```
 
 ## ¿Dónde dejo mi código?
@@ -327,7 +327,7 @@ Hello world!!
 
 - Primero deberás descargar el template de la misma forma que con los otros:
 ```bash
-bash <(wget -qO- https://github.com/RaniAgus/so-project-template/releases/latest/download/init.sh) tests
+bash <(wget -qO- https://github.com/RaniAgus/so-project-template/releases/download/v3.0.0/init.sh) tests
 ```
 
 - Segundo ~Brasil~, especificar qué biblioteca o framework vas a usar (las más 
