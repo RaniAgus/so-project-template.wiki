@@ -1,4 +1,4 @@
-## 1. ¿Cómo creo mis proyectos?
+## ¿Cómo creo mis proyectos?
 
 - Para crear un proyecto estándar podés descargar la carpeta `project/` desde 
 las [releases](https://github.com/RaniAgus/so-project-template/releases):
@@ -20,7 +20,7 @@ caso mediante la carpeta `shared/`:
 bash <(wget -qO- https://github.com/RaniAgus/so-project-template/releases/latest/download/init.sh) shared
 ```
 
-## 2. ¿Dónde dejo mi código?
+## ¿Dónde dejo mi código?
 
 Los proyectos funcionan bajo la siguiente estructura, adaptada para que
 [so-deploy](https://github.com/sisoputnfrba/so-deploy) funcione:
@@ -40,7 +40,7 @@ Los proyectos funcionan bajo la siguiente estructura, adaptada para que
       └─── settings.mk                        # Configuración del makefile
 ```
 
-## 3. ¿Cómo configuro el proyecto?
+## ¿Cómo configuro el proyecto?
 
 Podés configurar cada proyecto editando las variables que se encuentran en el 
 archivo `settings.mk` del mismo.
@@ -120,12 +120,12 @@ preprocesador, este es el lugar para hacerlo. Para más info sobre los flags de
 revisar la
 [docu oficial](https://gcc.gnu.org/onlinedocs/gcc-9.1.0/gcc/Invoking-GCC.html#Invoking-GCC).
 
-## 4. ¿Cómo lo importo en el IDE?
+## ¿Cómo lo importo en el IDE?
 
 - [Cómo importar en Eclipse](https://github.com/RaniAgus/so-project-template/wiki/Importar-desde-Eclipse)
 - Cómo importar en Visual Studio Code (WIP)
 
-## 5. ¿Qué comandos uso para compilar?
+## ¿Qué comandos uso para compilar?
 
 ### `make` / `make debug`
 
@@ -200,7 +200,7 @@ gcc -Wall -DDEBUG -g -o "bin/project.out" obj/main.o -I./include
 
 Se puede cortar la ejecución con `Ctrl`+`C`.
 
-## 6. ¿Cómo uso Valgrind?
+## ¿Cómo uso Valgrind?
 
 Para ejecutar Valgrind utilizamos las reglas `start`, `memcheck` o `helgrind`.
 Se pueden agregar flags extra para los dos últimos editando sus respectivas
@@ -323,7 +323,7 @@ Hello world!!
 ==13540== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
 ```
 
-## 7. ¿Cómo agrego tests unitarios?
+## ¿Cómo agrego tests unitarios?
 
 - Primero deberás descargar el template de la misma forma que con los otros:
 ```bash
@@ -363,7 +363,7 @@ del archivo fuente donde se encuentra `main()`, junto con el `#include`:
 #include <readline/readline.h>
 ```
 
-## 8. ¿Cómo despliego el proyecto?
+## ¿Cómo despliego el proyecto?
 
 Utilizando las reglas `make release` y `make install`, podemos desplegar el 
 repo con un solo comando usando el script de deploy que se encuentra en
