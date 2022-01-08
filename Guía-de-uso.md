@@ -329,7 +329,7 @@ Hello world!!
 
 - Primero deberás descargar el template de la misma forma que con los otros:
 ```bash
-bash <(wget -qO- https://github.com/RaniAgus/so-project-template/releases/latest/download/init.sh) project
+bash <(wget -qO- https://github.com/RaniAgus/so-project-template/releases/latest/download/init.sh) tests
 ```
 
 - Segundo ~Brasil~, especificar qué biblioteca o framework vas a usar (las más 
