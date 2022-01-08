@@ -1,4 +1,4 @@
-### 1. ¿Cómo creo mis proyectos?
+## 1. ¿Cómo creo mis proyectos?
 
 - Para crear un proyecto estándar podés descargar la carpeta `project/` desde 
 las [releases](https://github.com/RaniAgus/so-project-template/releases):
@@ -20,7 +20,7 @@ caso mediante la carpeta `shared/`:
 bash <(wget -qO- https://github.com/RaniAgus/so-project-template/releases/latest/download/init.sh) shared
 ```
 
-### 2. ¿Dónde dejo mi código?
+## 2. ¿Dónde dejo mi código?
 
 Los proyectos funcionan bajo la siguiente estructura, adaptada para que
 [so-deploy](https://github.com/sisoputnfrba/so-deploy) funcione:
@@ -40,12 +40,12 @@ Los proyectos funcionan bajo la siguiente estructura, adaptada para que
       └─── settings.mk                        # Configuración del makefile
 ```
 
-### 3. ¿Cómo configuro el proyecto?
+## 3. ¿Cómo configuro el proyecto?
 
 Podés configurar cada proyecto editando las variables que se encuentran en el 
 archivo `settings.mk` del mismo.
 
-#### Cambiar el nombre del proyecto
+### Cambiar el nombre del proyecto
 
 Por defecto, el makefile toma el nombre de la carpeta raíz como nombre del 
 proyecto. Para cambiar esto, se puede editar la variable `NAME`:
@@ -55,7 +55,7 @@ proyecto. Para cambiar esto, se puede editar la variable `NAME`:
 NAME=$(shell cd . && pwd | xargs basename)
 ```
 
-#### Agregar una biblioteca
+### Agregar una biblioteca
 
 Para incluir una biblioteca alcanza con editar la macro `LIBS` del makefile. 
 Si esta biblioteca no se encuentra instalada, para incluirla también se debe 
@@ -80,7 +80,7 @@ derecha (o sea, si `hilolay` depende de `utils` y ésta depende de
 `commons` y `pthread`, el orden correcto es el que figura arriba de este 
 párrafo).
 
-#### Incluir una biblioteca desde el código
+### Incluir una biblioteca desde el código
 
 Luego, para incluirla desde el código, los `#include`s se pueden poner entre 
 `<>` como path relativo a `{LIB_PATH}/include/`, por ejemplo, si 
@@ -102,7 +102,7 @@ La ventaja de usar `<>` es que si la ruta relativa cambia no hace falta hacer
 cambios en el código, simplemente alcanza con modificar el archivo 
 `settings.mk`.
 
-#### Configurar `gcc`
+### Configurar `gcc`
 
 Se puede cambiar los flags que se le pasen a `gcc` editando dos variables que
 pertenecen a configuraciones distintas (una de debug y otra de release):
@@ -120,14 +120,14 @@ preprocesador, este es el lugar para hacerlo. Para más info sobre los flags de
 revisar la
 [docu oficial](https://gcc.gnu.org/onlinedocs/gcc-9.1.0/gcc/Invoking-GCC.html#Invoking-GCC).
 
-### 4. ¿Cómo lo importo en el IDE?
+## 4. ¿Cómo lo importo en el IDE?
 
 - [Cómo importar en Eclipse](https://github.com/RaniAgus/so-project-template/wiki/Importar-desde-Eclipse)
 - Cómo importar en Visual Studio Code (WIP)
 
-### 5. ¿Qué comandos uso para compilar?
+## 5. ¿Qué comandos uso para compilar?
 
-#### `make` / `make debug`
+### `make` / `make debug`
 
 Compila el proyecto con flags para debugear.
 
@@ -146,7 +146,7 @@ $ make debug
 make: Nothing to be done for 'debug'.
 ```
 
-#### `make clean`
+### `make clean`
 
 Elimina los archivos generados al compilar:
 ```bash
@@ -167,7 +167,7 @@ gcc -Wall -DDEBUG -g -c -o "obj/main.o" src/main.c -I./include
 gcc -Wall -DDEBUG -g -o "bin/project.out" obj/main.o -I./include  
 ```
 
-#### `make watch`
+### `make watch`
 
 Esta regla utiliza la herramienta [entr](http://eradman.com/entrproject/), que 
 se deberá tener instalada antes de usar esta regla:
@@ -200,7 +200,7 @@ gcc -Wall -DDEBUG -g -o "bin/project.out" obj/main.o -I./include
 
 Se puede cortar la ejecución con `Ctrl`+`C`.
 
-### 6. ¿Cómo uso Valgrind?
+## 6. ¿Cómo uso Valgrind?
 
 Para ejecutar Valgrind utilizamos las reglas `start`, `memcheck` o `helgrind`.
 Se pueden agregar flags extra para los dos últimos editando sus respectivas
@@ -225,7 +225,7 @@ O editando la variable en el archivo `settings.mk`:
 ARGS=arg1 arg2 arg3
 ```
 
-#### `make start`
+### `make start`
 
 Útil para su uso al debugear el TP sin ninguna herramienta extra, ya que 
 Valgrind permite imprimir stack traces custom utilizando la función de Valgrind
@@ -244,7 +244,7 @@ Hello world!!
 ==12843== 
 ```
 
-#### `make daemon`
+### `make daemon`
 
 Es una mezcla de `watch` y `start`, ya que permite observar cambios en los 
 archivos del proyecto y, en este caso, ejecutar `make start`:
@@ -277,7 +277,7 @@ Hola mundo!!
 
 Se puede reiniciar con `q` o finalizar con `Ctrl`+`C`.
 
-#### `make memcheck`
+### `make memcheck`
 
 Útil para verificar errores de manejo de memoria: uso de variables sin 
 inicializar, memory leaks, etc. Para más info, ver 
@@ -303,7 +303,7 @@ Hello world!!
 ==13429== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
 ```
 
-#### `make helgrind`
+### `make helgrind`
 
 Útil para diagnosticar problemas de sincronización, como por ejemplo posibles
 condiciones de carrera. Para más info, ver: https://youtu.be/knRei6OBU4Q?t=536
@@ -323,9 +323,7 @@ Hello world!!
 ==13540== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
 ```
 
-### 7. ¿Cómo agrego tests unitarios?
-
-¡Es muy sencillo! 
+## 7. ¿Cómo agrego tests unitarios?
 
 - Primero deberás descargar el template de la misma forma que con los otros:
 ```bash
@@ -365,13 +363,13 @@ del archivo fuente donde se encuentra `main()`, junto con el `#include`:
 #include <readline/readline.h>
 ```
 
-### 8. ¿Cómo despliego el proyecto?
+## 8. ¿Cómo despliego el proyecto?
 
 Utilizando las reglas `make release` y `make install`, podemos desplegar el 
 repo con un solo comando usando el script de deploy que se encuentra en
 [so-deploy](https://github.com/sisoputnfrba/so-deploy). 
 
-#### `make release`
+### `make release`
 
 Compila el proyecto con flags de release. Al igual que `make debug`, solamente
 recompila cuando es necesario:
@@ -384,7 +382,7 @@ gcc -O3 -Wall -DNDEBUG -o "bin/project.out" obj/main.o -I./include
 
 Para usar esta regla, debemos pasarle el flag `-m=release` al script.
 
-#### `make install`
+### `make install`
 
 Para instalar una biblioteca compartida, se pueden usar las comandos 
 `make install` y `make uninstall` respectivamente.
@@ -398,7 +396,7 @@ INST_LIB=/usr/local/lib
 INST_H=/usr/local/include
 ```
 
-### ¿Cómo hago para acordarme de todos estos comandos?
+## ¿Cómo hago para acordarme de todos estos comandos?
 
 ¡No hace falta! Podés usar la regla `help` para ver todos los comandos 
 disponibles:
