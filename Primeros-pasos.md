@@ -1,3 +1,5 @@
+### Crear
+
 Podés crear un proyecto descargando la carpeta `project` de este repo
 y cambiándole el nombre manualmente, o ejecutando el script 
 [init.sh](https://raw.githubusercontent.com/RaniAgus/so-project-template/release/v3.0.0/init.sh)
@@ -30,6 +32,8 @@ Una breve explicación de cada uno:
 | makefile    | Makefile utilizado para compilar el proyecto                               |
 | settings.mk | Configuración extra del proyecto (aprenderemos más a lo largo de la guía)  | 
 
+## Compilar
+
 Podemos compilar el proyecto desde la consola usando `make`:
 
 ```bash
@@ -50,6 +54,8 @@ Lo cual creará dos directorios con archivos dentro:
 | ---------- | ------------------------------------------------------------------------------------ |
 | obj        | Carpeta en donde el compilador deja todos los archivos intermedios en la compilación |
 | bin        | Carpeta en donde se guarda el ejecutable final                                       | 
+
+## Ejecutar
 
 Entonces, para ejecutar el archivo compilado sin cambiar de 
 carpeta con `cd` podemos hacer `./bin/{nombre_del_proyecto}.out`:
