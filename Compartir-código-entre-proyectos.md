@@ -126,4 +126,3 @@ encuentran. Por lo tanto, también podemos hacer el `#include` de esta forma:
 
 - [[Importar un proyecto tipo biblioteca en Visual Studio Code]]
 - [[Importar un proyecto tipo biblioteca en Eclipse]]
-- [[Configurar flags para `gcc`]]
