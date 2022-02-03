@@ -1,4 +1,4 @@
-### Crear
+## Crear
 
 Podés crear un proyecto descargando la carpeta `project` de este repo
 y cambiándole el nombre manualmente, o ejecutando el script 
