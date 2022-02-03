@@ -87,7 +87,6 @@ bibliotecas en las siguientes 3 rutas:
 
 Por lo que tendríamos que indicarle que además debe buscar en la
 carpeta donde está nuestro archivo `lib{nombre_de_la_static_lib}.a`.
-
 Para esto, debemos editar la variable `STATIC_LIBPATHS` del archivo
 `settings.mk` de nuestro proyecto.
 
@@ -103,7 +102,7 @@ importar en dónde se encuentre nuestro repo.
 ### Incluir en el código
 
 Hay dos formas de incluir los headers de la biblioteca en nuestro código.
-La más simple es utilizando rutas relativas entre comillas:
+La que puede sonar más simple es utilizando rutas relativas entre comillas:
 
 ```c
 // En src/main.c
@@ -111,10 +110,10 @@ La más simple es utilizando rutas relativas entre comillas:
 #include "../../static/include/utils/hello.h"
 ```
 
-Sin embargo, cuando configuramos `STATIC_LIBPATHS` también permitimos
-que el [compilador](https://linux.die.net/man/1/gcc) vaya a buscar los
-headers de la biblioteca a la carpeta `include` donde se encuentran. Por lo
-tanto, también podemos incluirlos de esta forma:
+Sin embargo, existe una mejor forma de hacerlo: la variable `STATIC_LIBPATHS` 
+que configuramos también permite que el [compilador](https://linux.die.net/man/1/gcc) 
+vaya a buscar los headers de la biblioteca a la carpeta `include` donde se 
+encuentran. Por lo tanto, también podemos hacer el `#include` de esta forma:
 
 ```c
 #include <utils/hello.h>
