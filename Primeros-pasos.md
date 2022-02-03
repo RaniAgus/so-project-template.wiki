@@ -62,5 +62,5 @@ Hello world!!
 ## Próximos pasos
 - [Importar en Eclipse (video)](https://www.youtube.com/watch?v=PgrORWmUxkI)
 - [[Importar en Visual Studio Code]]
-- [[Compartir código entre proyectos]]
+- [[Agregar una biblioteca]]
 
