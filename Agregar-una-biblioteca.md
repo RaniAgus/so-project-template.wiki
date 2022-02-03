@@ -1,5 +1,3 @@
-# Agregar una biblioteca
-
 Para acceder a funciones de algunas bibliotecas como las  `commons`
 hace falta avisarle al [linker](https://linux.die.net/man/1/ld) que las vincule al momento de compilar.
 
