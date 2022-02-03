@@ -57,7 +57,7 @@ Lo cual creará dos directorios con archivos dentro:
 
 ## Ejecutar
 
-Entonces, para ejecutar el archivo compilado sin cambiar de 
+Por último, para ejecutar el archivo compilado sin cambiar de 
 carpeta con `cd` podemos hacer `./bin/{nombre_del_proyecto}.out`:
 
 ```bash
