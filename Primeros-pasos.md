@@ -1,5 +1,3 @@
-# Primeros pasos
-
 Podés crear un proyecto descargando la carpeta `project` de este repo
 y cambiándole el nombre manualmente, o ejecutando el script 
 [init.sh](https://raw.githubusercontent.com/RaniAgus/so-project-template/release/v3.0.0/init.sh)
