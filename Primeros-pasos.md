@@ -60,7 +60,7 @@ Hello world!!
 ```
 
 ## Próximos pasos
-- [Importar un projecto con Makefile en Eclipse (video)](https://www.youtube.com/watch?v=PgrORWmUxkI)
-- [[Importar un proyecto con Makefile en Visual Studio Code]]
+- [Importar en Eclipse (video)](https://www.youtube.com/watch?v=PgrORWmUxkI)
+- [[Importar en Visual Studio Code]]
 - [[Agregar una biblioteca]]
 
