@@ -122,3 +122,8 @@ tanto, también podemos incluirlos de esta forma:
 
 > Por esta razón incluí una subcarpeta `utils` entre los `src`, aunque 
 > tenerla o no (y con ese nombre) es completamente opcional.
+
+## Próximos pasos
+
+- [[Importar un proyecto tipo biblioteca en Visual Studio Code]]
+- [[Importar un proyecto tipo biblioteca en Eclipse]]
