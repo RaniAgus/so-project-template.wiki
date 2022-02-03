@@ -47,8 +47,8 @@ Para compilarla, también haremos `make`:
 $ make
 ```
 
-Y, en este caso, generaremos un archivo de nombre 
-`lib{nombre_de_la_static_lib}.a`, en una subcarpeta `bin`:
+Y, en este caso, generaremos un archivo de extensión `.a` en 
+una subcarpeta `bin`:
 
 ```
 .
