@@ -51,7 +51,7 @@ Y, en este caso, generaremos un archivo de extensión `.a` en
 una subcarpeta `bin`:
 
 ```
-.
+static
 ├── bin
 │   └── libstatic.a
 └── obj
