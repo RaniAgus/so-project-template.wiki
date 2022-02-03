@@ -6,11 +6,12 @@ hace falta avisarle al [linker](https://linux.die.net/man/1/ld) que las vincule 
 #include <stdio.h>
 #include <commons/collections/list.h>
 
-int main(int argc, char* argv[]) {
+int main(void) {
     t_list* names = list_create();
-    list_add(names, "Foo");
-    list_add(names, "Bar");
-    list_add(names, "Baz");
+    list_add(names, "Mick");
+    list_add(names, "Keith");
+    list_add(names, "Ronnie");
+    list_add(names, "Charlie");
 
     list_iterate(names, (void*) puts);
 
